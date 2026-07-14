@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Report Review"
+  short_description: "Review low-trust AI Feishu reports"
+  default_prompt: "Use $feishu-report-review to read this Feishu report, summarize the core issues, then wait for my feedback before commenting."
